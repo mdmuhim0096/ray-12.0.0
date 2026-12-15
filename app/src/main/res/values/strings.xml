@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Ray</string>
+    <string name="home_title">Ray</string>
+    <string name="home_subtitle">Mobile Video Studio</string>
+    <string name="action_new_project">New Project</string>
+    <string name="action_import_media">Import Media</string>
+    <string name="action_settings">Settings</string>
+    <string name="recent_projects_title">Recent Projects</string>
+    <string name="empty_projects_title">Your studio canvas awaits</string>
+    <string name="empty_projects_subtitle">Start a new project or import videos, photos, and audio to begin editing.</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_create">Create</string>
+    <string name="action_save">Save</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_project_menu">Project options</string>
+    <string name="cd_search_projects">Search projects</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="action_download_media">Download Media</string>
+    <string name="download_screen_title">Media Downloader</string>
+    <string name="download_screen_subtitle">Grab direct video or audio &amp; save to Files</string>
+    <string name="cd_download_media">Open media downloader</string>
+</resources>

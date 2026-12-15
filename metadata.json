@@ -1,0 +1,6 @@
+{
+  "name": "Ray",
+  "description": "A mobile video editor with multi-track timeline, filters, effects, transitions, text overlays, audio mixing, and Media3 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
